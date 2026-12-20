@@ -46,7 +46,7 @@ Sibling project: [FELINE NAVIDAD](https://github.com/danyiimp/astra-worlds-2026-
 | Find a room | G or *Places* | *Places* |
 | Back to the market / back to the film | R / Esc or C | buttons |
 
-Sound may need one click or tap to start. A browser with WebGL2 and hardware acceleration is recommended; it is a heavy scene. Touch controls were checked in an emulated 390×844 viewport, not on a physical phone.
+Sound may need one click or tap to start. A browser with WebGL2 and hardware acceleration is recommended; it is a heavy scene. Touch controls were checked in an emulated 390×844 viewport.
 
 ## How it was built
 
