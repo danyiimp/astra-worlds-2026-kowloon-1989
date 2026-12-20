@@ -1,0 +1,42 @@
+{
+  "name": "astra-worlds-2026-kowloon-1989",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "capture": "node tools/capture.mjs",
+    "score": "node tools/audio.mjs && ffmpeg -y -loglevel error -f f32le -ar 48000 -ac 2 -i .cache/score.f32 -c:a libopus -vbr on -b:a 179k public/audio/city.opus",
+    "record": "node tools/record.mjs",
+    "webm": "ffmpeg -nostdin -y -hide_banner -loglevel error -i demo/demo.mp4 -f f32le -ar 48000 -ac 2 -i .cache/score.f32 -map 0:v:0 -map 1:a:0 -c:v libsvtav1 -svtav1-params lp=6:tune=0 -preset 6 -crf 18 -g 120 -pix_fmt yuv420p -colorspace bt709 -color_trc bt709 -color_primaries bt709 -c:a libopus -b:a 224k demo/chromium.webm",
+    "measure": "node tools/measure.mjs 0 8 13 19 24 30 39 45 52 60 66",
+    "record:r2": "ROUND=2 node tools/record.mjs",
+    "titles:r2": "sh tools/titles.sh",
+    "score:r2": "python3 tools/score_r2.py",
+    "deliver:r2": "node tools/deliver.mjs",
+    "verify:r2": "node tools/deliver.mjs --verify",
+    "stills:r2": "node tools/stills-r2.mjs",
+    "build:r3": "vite build --config r3/vite.config.js",
+    "build:pages": "npm run build:r3 && npm run build && node tools/pages-finalize.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@playwright/cli": "0.1.27",
+    "playwright": "1.58.2",
+    "vite": "7.3.1"
+  },
+  "description": "Kowloon Walled City 1989: an evolving, walkable Three.js city. Astra Worlds 2026 (OpenAI GPT-6.3 Astra Worlds challenge).",
+  "license": "MIT",
+  "author": "Daniil Malai (https://github.com/danyiimp)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danyiimp/astra-worlds-2026-kowloon-1989.git"
+  },
+  "homepage": "https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/"
+}
