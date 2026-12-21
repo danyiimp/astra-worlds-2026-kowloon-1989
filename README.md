@@ -7,6 +7,8 @@
   <a href="https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/r3/?walk"><b>🚶 WALK IN: explore on foot</b></a>
 </p>
 
+> **Publication edition.** The canonical public artifact is the existing Round 3 Three.js build and its 2:04 walkthrough demo. It is the version to submit or share. A separate local Cycles character study is retained privately and is not presented as the public master.
+
 <p align="center">
   <a href="demo/kowloon-1989-walkthrough.mp4"><img src="docs/preview.gif" alt="Kowloon Walled City 1989: preview" width="640"></a>
   <br><sub>Preview. <a href="demo/kowloon-1989-walkthrough.mp4">Full 2-minute walkthrough (MP4, 720p, 24 MB)</a></sub>
